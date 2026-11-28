@@ -1,0 +1,37 @@
+name: Problema (bug)
+description: Algo não funciona como o guia diz
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Não cole chaves, tokens, telefones, nomes de clientes ou conversas reais."
+  - type: dropdown
+    id: modulo
+    attributes:
+      label: Módulo
+      options: [Instalador, Painel, Carteiro (WhatsApp), Plano B, Placar e auto-melhoria, Entrega (Google), Reunião, Sistema, Prospecção, Documentação]
+    validations:
+      required: true
+  - type: textarea
+    id: o-que
+    attributes:
+      label: O que aconteceu e o que você esperava
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como reproduzir
+      placeholder: "1. ...\n2. ...\n3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: saida
+    attributes:
+      label: Mensagem de erro ou saída dos testes
+      render: text
+  - type: input
+    id: ambiente
+    attributes:
+      label: Ambiente
+      placeholder: "Windows 11, Python 3.12.7, Chrome 131, com/sem GPU"

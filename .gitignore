@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Dados locais da estrutura (banco, logs, cargas, propostas geradas)
+estrutura/dados/
+estrutura/propostas/
+*.db
+*.db-journal
+*.log
+
+# Segredos (o arquivo de verdade fica em %USERPROFILE%\.iaops-segredos\, fora do repositório)
+.env
+*.env
+!.env.example
+segredos*
+
+# Seus dados de negócio (não suba leads, clientes nem conversas)
+leads/
+dados-clientes/
+backups-planilha/
+reunioes/
+clientes/*
+!clientes/_modelo/
+*.xlsx
+!exemplos/*.xlsx
+
+# Mídia e modelos
+*.mkv
+*.mp4
+*.wav
+*.mp3
+*.ogg
+models/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+.claude/settings.local.json

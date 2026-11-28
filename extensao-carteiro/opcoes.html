@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>IA Ops Carteiro</title>
+<style>body{font:14px/1.5 system-ui,sans-serif;margin:16px;min-width:300px}label{display:block;margin:12px 0 4px;font-weight:500}input,select{width:100%;padding:6px;box-sizing:border-box}button{margin-top:16px;padding:8px 16px}.suave{color:#5d6a64;font-size:12px}</style>
+</head><body>
+<h3>IA Ops Carteiro (só leitura)</h3>
+<p class="suave">Um perfil do Chrome por número. Esta extensão lê o WhatsApp Web deste perfil e manda para o carteiro no PC. Ela nunca envia mensagem.</p>
+<label for="numero">Número deste perfil</label>
+<select id="numero"><option value="P1">Prospecção 1 (P1)</option><option value="P2">Prospecção 2 (P2)</option><option value="principal">Principal (clientes)</option></select>
+<label for="receptor">Endereço do carteiro</label><input id="receptor" value="http://127.0.0.1:8766">
+<label for="token">Token do carteiro</label><input id="token" type="password">
+<label for="abrir_ini">Pode abrir conversas a partir de (hora de Brasília)</label><input id="abrir_ini" type="number" min="0" max="23" value="10">
+<label for="abrir_fim">até</label><input id="abrir_fim" type="number" min="0" max="24" value="23">
+<label for="modo">Modo</label>
+<select id="modo"><option value="normal">Normal (lê o que chega)</option><option value="varredura">Carga inicial (abre todas as conversas dos últimos 60 dias)</option><option value="diagnostico">Diagnóstico (só mostra no console o que está vendo)</option></select>
+<button id="salvar">Salvar</button> <span id="ok" class="suave"></span>
+<script src="opcoes.js"></script>
+</body></html>

@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "IA Ops Carteiro (só leitura)",
+  "version": "1.0.0",
+  "description": "Lê as conversas do WhatsApp Web deste perfil e manda para o carteiro da agência no próprio PC. Nunca envia mensagem.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://web.whatsapp.com/*", "http://127.0.0.1:8766/*"],
+  "content_scripts": [{ "matches": ["https://web.whatsapp.com/*"], "js": ["content.js"], "run_at": "document_idle" }],
+  "background": { "service_worker": "background.js" },
+  "options_page": "opcoes.html",
+  "action": { "default_title": "IA Ops Carteiro", "default_popup": "opcoes.html" }
+}

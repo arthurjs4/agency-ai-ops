@@ -1,0 +1,4 @@
+# Transcrição de áudios do WhatsApp e das reuniões (opcional).
+# Placa NVIDIA: também instale nvidia-cublas-cu12 e nvidia-cudnn-cu12. Sem placa: IAOPS_WHISPER_DEVICE=cpu.
+faster-whisper>=1.1
+numpy>=1.26

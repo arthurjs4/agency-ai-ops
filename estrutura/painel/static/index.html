@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IA Ops · Painel</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0f6b4f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div id="entrar" class="entrar" hidden>
+  <form id="form-entrar" class="cartao">
+    <h1>IA Ops · Painel</h1>
+    <label for="nome">Usuário</label><input id="nome" autocomplete="username" required>
+    <label for="senha">Senha</label><input id="senha" type="password" autocomplete="current-password" required>
+    <button type="submit">Entrar</button>
+    <p id="erro-entrar" class="erro" role="alert"></p>
+  </form>
+</div>
+<div id="app" class="app" hidden>
+  <nav class="menu" aria-label="Telas">
+    <div class="marca">IA<span>painel</span></div>
+    <a href="#hoje" data-tela="hoje">Hoje</a>
+    <a href="#leads" data-tela="leads">Leads</a>
+    <a href="#funil" data-tela="funil">Funil</a>
+    <a href="#perguntar" data-tela="perguntar">Perguntar ao Claude</a>
+    <a href="#aprovacoes" data-tela="aprovacoes">Aprovações <b id="n-aprov" class="contador" hidden></b></a>
+    <a href="#estrutura" data-tela="estrutura">Mapa da estrutura <b id="n-estr" class="contador alerta" hidden></b></a>
+    <a href="#placar" data-tela="placar">Placar</a>
+    <a href="#custos" data-tela="custos">Custos de IA</a>
+    <a href="#chat" data-tela="chat">Chat</a>
+    <a href="#alertas" data-tela="alertas">Central de alertas</a>
+    <a href="#conhecimento" data-tela="conhecimento">Conhecimento</a>
+    <details><summary>Em construção</summary>
+      <a href="#clientes" data-tela="clientes">Clientes</a>
+      <a href="#prospeccao" data-tela="prospeccao">Prospecção</a>
+      <a href="#mensagens" data-tela="mensagens">Mensagens</a>
+      <a href="#reunioes" data-tela="reunioes">Reuniões</a>
+      <a href="#financeiro" data-tela="financeiro">Financeiro</a>
+      <a href="#calendario" data-tela="calendario">Calendário do nicho</a>
+      <a href="#metas" data-tela="metas">Metas da semana</a>
+    </details>
+    <div class="rodape-menu"><span id="eu"></span> · <a href="#" id="sair">sair</a></div>
+  </nav>
+  <main id="tela" class="tela" tabindex="-1"></main>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

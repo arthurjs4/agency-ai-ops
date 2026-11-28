@@ -1,0 +1,21 @@
+name: Ideia ou melhoria
+description: Sugira um recurso novo ou uma adaptação
+labels: [melhoria]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qual problema isso resolve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Como você imagina a solução
+  - type: checkboxes
+    id: principios
+    attributes:
+      label: Princípios do projeto
+      options:
+        - label: A ideia mantém uma pessoa enviando as mensagens e aprovando mudanças estruturais.
+          required: true
